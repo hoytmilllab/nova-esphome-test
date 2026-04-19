@@ -1,0 +1,19 @@
+{
+  "type": "micro",
+  "wake_word": "Nova",
+  "author": "Danny / HoytMill",
+  "website": "https://github.com/lukcz/ha-wakeword-trainer",
+  "model": "nova_v3.tflite",
+  "trained_languages": [
+    "en"
+  ],
+  "version": 2,
+  "micro": {
+    "probability_cutoff": 0.9,
+    "feature_step_size": 10,
+    "sliding_window_size": 5,
+    "tensor_arena_size": 26080,
+    "minimum_esphome_version": "2024.7.0",
+    "probability_cutoff_source": "config"
+  }
+}
